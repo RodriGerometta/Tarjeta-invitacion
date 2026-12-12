@@ -1,0 +1,53 @@
+/* ---- Variables globales ---- */
+:root {
+  --fuente-titulo: 'Fraunces', Georgia, serif;
+  --fuente-manuscrito: 'Dancing Script', cursive;
+  --fuente-cuerpo: 'Inter', system-ui, sans-serif;
+
+  --papel: #fffdf8;
+  --tinta: #2b2440;
+  --tinta-suave: #6b6480;
+  --acento: #e8556f;
+  --acento-oscuro: #c73e57;
+  --borde: #efe7db;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ---- Fondo festivo de la página ---- */
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-family: var(--fuente-cuerpo);
+  color: var(--tinta);
+  background-color: #241b4b;
+  background-image:
+    radial-gradient(
+      circle at 12% 18%,
+      rgba(232, 85, 111, 0.4),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 88% 82%,
+      rgba(242, 179, 61, 0.35),
+      transparent 50%
+    ),
+    radial-gradient(rgba(255, 255, 255, 0.13) 1.5px, transparent 1.5px);
+  background-size:
+    auto,
+    auto,
+    36px 36px;
+  background-attachment: fixed;
+}
+
+/* La tarjeta queda centrada en la pantalla */
+#root {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
